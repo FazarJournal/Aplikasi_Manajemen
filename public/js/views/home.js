@@ -122,7 +122,6 @@ function summaryCard(summary) {
     el('span', { class: 'home-stat__head' },
       el('span', { class: 'home-stat__icon', html: summary.moduleIcon }),
       el('span', { class: 'home-stat__module', text: summary.moduleName }),
-      el('span', { class: 'home-stat__arrow', html: icon('arrowRight', 'h-4 w-4') }),
     ),
     el('span', { class: 'home-stat__value', text: summary.value }),
     el('span', { class: 'home-stat__label', text: summary.label }),

@@ -1867,3 +1867,466 @@ body .app-header .notification-badge {
     gap: 22px;
   }
 }
+
+/* --------------------------------------------------------------------------
+   Tema terang: header dan top bar mengikuti permukaan terang, bukan hijau tua
+   -------------------------------------------------------------------------- */
+html[data-theme="light"] body .app-header,
+html[data-theme="light"] body.is-home .app-header {
+  border-bottom-color: var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+}
+
+html[data-theme="light"] body .app-header p {
+  color: var(--muted);
+}
+
+html[data-theme="light"] body .app-header #header-title {
+  color: var(--text);
+}
+
+html[data-theme="light"] body .app-header .app-header__button,
+html[data-theme="light"] body .app-header .app-header__button--quiet {
+  border-color: transparent;
+  background: transparent;
+  color: rgb(var(--ink-rgb) / 0.72);
+}
+
+html[data-theme="light"] body .app-header .app-header__button:hover,
+html[data-theme="light"] body .app-header .app-header__button:hover:not(.app-header__button--quiet),
+html[data-theme="light"] body .app-header .app-header__button--quiet:hover {
+  background: rgb(var(--ink-rgb) / 0.06);
+  color: var(--text);
+}
+
+html[data-theme="light"] body .app-header .app-header__button.is-active {
+  border-color: rgb(var(--brand-rgb) / 0.25);
+  background: rgb(var(--brand-rgb) / 0.1);
+  color: var(--primary-strong);
+}
+
+html[data-theme="light"] body .app-header :focus-visible {
+  outline-color: var(--primary-strong);
+}
+
+html[data-theme="light"] body .app-header .notification-badge,
+html[data-theme="light"] body.is-home .notification-badge {
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+/* --------------------------------------------------------------------------
+   Tema terang: latar halaman lebih gelap, konten utama putih lembut
+   Permukaan modul, pencarian, dan pengaturan memakai kartu putih dengan
+   bayangan tipis di atas latar sage, sejajar dengan Beranda dan Menu.
+   -------------------------------------------------------------------------- */
+html[data-theme="light"] body .btn--secondary {
+  border-color: rgba(18, 38, 28, 0.1);
+  background: var(--surface-2);
+  color: var(--text);
+  box-shadow: 0 6px 16px rgba(18, 38, 28, 0.05);
+}
+
+html[data-theme="light"] body .btn--secondary:hover:not(:disabled) {
+  border-color: rgba(18, 38, 28, 0.16);
+  background: var(--surface-2);
+  box-shadow: 0 10px 22px rgba(18, 38, 28, 0.08);
+}
+
+html[data-theme="light"] body .status-badge--neutral {
+  border-color: rgba(18, 38, 28, 0.08);
+  background: var(--surface-3);
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] body .empty-card {
+  border-color: rgba(18, 38, 28, 0.16);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(22, 163, 74, 0.08), transparent 56%),
+    rgba(255, 255, 255, 0.72);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.045);
+}
+
+html[data-theme="light"] body .empty-card__icon:not(.empty-card__icon--danger) {
+  border-color: transparent;
+  background: var(--primary-soft);
+  color: var(--primary-strong);
+}
+
+/* Pencarian modul */
+html[data-theme="light"] body .search-field {
+  border-color: rgba(18, 38, 28, 0.08);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .search-field:focus-within {
+  border-color: rgba(22, 163, 74, 0.4);
+  background: var(--surface-2);
+  box-shadow:
+    0 0 0 3px rgba(22, 163, 74, 0.1),
+    0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .search-field__clear {
+  background: var(--surface-3);
+}
+
+html[data-theme="light"] body .search-view .module-card {
+  border-color: rgba(18, 38, 28, 0.055);
+  border-radius: 18px;
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .search-view .module-card:hover {
+  border-color: rgba(18, 38, 28, 0.055);
+  background: var(--surface-2);
+  box-shadow: 0 16px 34px rgba(18, 38, 28, 0.09);
+}
+
+html[data-theme="light"] body .search-view .module-card__version {
+  background: var(--surface-3);
+}
+
+html[data-theme="light"] body .search-view .module-card__arrow {
+  background: rgba(52, 211, 153, 0.14);
+  color: #047857;
+}
+
+html[data-theme="light"] body .search-empty {
+  border-color: rgba(18, 38, 28, 0.16);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+html[data-theme="light"] body .search-empty__icon {
+  background: var(--surface-3);
+}
+
+/* Notifikasi */
+html[data-theme="light"] body .notif-row {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: var(--surface-2);
+  box-shadow: 0 6px 18px rgba(18, 38, 28, 0.045);
+}
+
+html[data-theme="light"] body .notif-row:hover {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: var(--surface-2);
+  box-shadow: 0 10px 24px rgba(18, 38, 28, 0.075);
+}
+
+html[data-theme="light"] body .notif-empty {
+  border-color: rgba(18, 38, 28, 0.16);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+/* Pengaturan */
+html[data-theme="light"] body .theme-option:not(.is-active) {
+  border-color: rgba(18, 38, 28, 0.08);
+  background: #f6faf8;
+}
+
+html[data-theme="light"] body .storage-panel {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: #f5faf7;
+}
+
+html[data-theme="light"] body .storage-bar {
+  background: #e2ede7;
+}
+
+/* Modul Tugas */
+html[data-theme="light"] body .module-content .tugas-stat,
+html[data-theme="light"] body .module-content .keuangan-stat,
+html[data-theme="light"] body .module-content .latihan-stat {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .tugas-stat__label,
+html[data-theme="light"] body .module-content .keuangan-stat__label {
+  color: var(--muted);
+}
+
+html[data-theme="light"] body .module-content .tugas-filters,
+html[data-theme="light"] body .module-content .keuangan-filters,
+html[data-theme="light"] body .module-content .keuangan-tabs {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 8px 22px rgba(18, 38, 28, 0.05);
+}
+
+html[data-theme="light"] body .module-content .tugas-item,
+html[data-theme="light"] body .module-content .keuangan-item {
+  border-color: rgba(18, 38, 28, 0.055);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .tugas-item:hover,
+html[data-theme="light"] body .module-content .keuangan-item:hover {
+  border-color: rgba(18, 38, 28, 0.08);
+  background: var(--surface-2);
+  box-shadow: 0 16px 34px rgba(18, 38, 28, 0.09);
+}
+
+html[data-theme="light"] body .module-content .task-chip:not(.task-chip--overdue):not(.task-chip--today) {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: #f1f8f4;
+}
+
+html[data-theme="light"] body .module-content .tugas-empty,
+html[data-theme="light"] body .module-content .keuangan-empty {
+  border-color: rgba(18, 38, 28, 0.16);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(22, 163, 74, 0.08), transparent 58%),
+    rgba(255, 255, 255, 0.72);
+}
+
+/* Modul Keuangan */
+html[data-theme="light"] body .module-content .keuangan-hero {
+  border-color: rgba(22, 163, 74, 0.13);
+  background:
+    radial-gradient(ellipse 58% 95% at 100% 0%, rgba(52, 211, 153, 0.28), transparent 66%),
+    linear-gradient(145deg, #f2fdf7, #dcf7e8 72%, #c9f1dc);
+  box-shadow:
+    0 14px 32px rgba(18, 38, 28, 0.08),
+    inset 0 0 0 1px rgba(22, 163, 74, 0.08);
+}
+
+html[data-theme="light"] body .module-content .keuangan-hero::after {
+  background: rgba(52, 211, 153, 0.18);
+}
+
+html[data-theme="light"] body .module-content .keuangan-hero__eyebrow {
+  color: #1f4d38;
+}
+
+html[data-theme="light"] body .module-content .keuangan-hero__value {
+  color: #0b2a1c;
+}
+
+html[data-theme="light"] body .module-content .keuangan-hero__meta {
+  color: #1f4d38;
+}
+
+html[data-theme="light"] body .module-content .keuangan-wallet {
+  border-color: rgba(18, 38, 28, 0.055);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .keuangan-wallet__name {
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] body .keuangan-account-row {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: #f5faf7;
+}
+
+html[data-theme="light"] body .module-content .keuangan-report-card {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 8px 22px rgba(18, 38, 28, 0.05);
+}
+
+html[data-theme="light"] body .module-content .keuangan-report-panel {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .keuangan-day__label {
+  color: var(--muted);
+}
+
+html[data-theme="light"] body .module-content .keuangan-item__meta {
+  color: var(--muted);
+}
+
+/* Modul Latihan Soal */
+html[data-theme="light"] body .module-content .latihan-hero {
+  border-color: rgba(22, 163, 74, 0.13);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(52, 211, 153, 0.28), transparent 48%),
+    linear-gradient(145deg, #f2fdf7, #dcf7e8 72%, #c9f1dc);
+  box-shadow:
+    0 14px 32px rgba(18, 38, 28, 0.08),
+    inset 0 0 0 1px rgba(22, 163, 74, 0.08);
+}
+
+html[data-theme="light"] body .module-content .latihan-hero::after {
+  background: rgba(52, 211, 153, 0.2);
+}
+
+html[data-theme="light"] body .module-content .latihan-hero__eyebrow {
+  color: #15803d;
+}
+
+html[data-theme="light"] body .module-content .latihan-hero__title {
+  color: #0b2a1c;
+}
+
+html[data-theme="light"] body .module-content .latihan-hero__text {
+  color: #1f4d38;
+}
+
+html[data-theme="light"] body .module-content .latihan-bank {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .latihan-count {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: var(--surface-2);
+}
+
+html[data-theme="light"] body .module-content .latihan-history__row {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 8px 22px rgba(18, 38, 28, 0.05);
+}
+
+html[data-theme="light"] body .module-content .latihan-history__empty {
+  border-color: rgba(18, 38, 28, 0.16);
+  background: rgba(255, 255, 255, 0.72);
+}
+
+html[data-theme="light"] body .module-content .latihan-question {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .latihan-option:not(.is-correct):not(.is-wrong) {
+  border-color: rgba(18, 38, 28, 0.08);
+  background: #f6faf8;
+}
+
+html[data-theme="light"] body .module-content .latihan-option:not(.is-correct):not(.is-wrong):not(:disabled):hover {
+  border-color: rgba(22, 163, 74, 0.3);
+  background: rgba(52, 211, 153, 0.1);
+}
+
+html[data-theme="light"] body .module-content .latihan-feedback:not(.latihan-feedback--success):not(.latihan-feedback--danger) {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: #f6faf8;
+}
+
+html[data-theme="light"] body .module-content .latihan-hold {
+  background: rgba(255, 255, 255, 0.78);
+}
+
+html[data-theme="light"] body .module-content .latihan-result {
+  border-color: rgba(22, 163, 74, 0.14);
+  background:
+    radial-gradient(circle at 50% 0%, rgba(52, 211, 153, 0.2), transparent 58%),
+    var(--surface-2);
+  box-shadow: 0 14px 32px rgba(18, 38, 28, 0.08);
+}
+
+html[data-theme="light"] body .module-content .latihan-review {
+  border-color: rgba(18, 38, 28, 0.06);
+  background: var(--surface-2);
+  box-shadow: 0 10px 28px rgba(18, 38, 28, 0.055);
+}
+
+html[data-theme="light"] body .module-content .latihan-review__item {
+  border-color: rgba(18, 38, 28, 0.07);
+  background: #f5faf7;
+}
+
+/* Bilah bawah tema terang: permukaan terang, bukan latar sage */
+html[data-theme="light"] body .bottom-nav {
+  border-top-color: rgba(18, 38, 28, 0.08);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 -10px 28px rgba(18, 38, 28, 0.06);
+}
+
+/* Formulir tema terang: lembar lebih gelap seperti latar halaman,
+   sedangkan kolom isian dan konten utama tetap terang */
+html[data-theme="light"] body .ui-dialog--form {
+  border-color: rgba(18, 38, 28, 0.09);
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(22, 163, 74, 0.07), transparent 42%),
+    linear-gradient(160deg, #eff6f1, #e5efe9);
+  box-shadow: 0 30px 80px rgba(18, 38, 28, 0.22);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-dialog__close:hover {
+  background: rgba(18, 38, 28, 0.06);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-dialog__description,
+html[data-theme="light"] body .ui-dialog--form .ui-field__helper {
+  color: var(--muted);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-field__label {
+  color: var(--text-secondary);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-input,
+html[data-theme="light"] body .ui-dialog--form .ui-select,
+html[data-theme="light"] body .ui-dialog--form .ui-textarea {
+  border-color: rgba(18, 38, 28, 0.1);
+  background: #ffffff;
+  color: var(--text);
+  box-shadow: 0 4px 12px rgba(18, 38, 28, 0.04);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-input::placeholder,
+html[data-theme="light"] body .ui-dialog--form .ui-textarea::placeholder {
+  color: #61796b;
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-input:hover,
+html[data-theme="light"] body .ui-dialog--form .ui-select:hover,
+html[data-theme="light"] body .ui-dialog--form .ui-textarea:hover {
+  border-color: rgba(18, 38, 28, 0.18);
+  background: #ffffff;
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-input:focus,
+html[data-theme="light"] body .ui-dialog--form .ui-select:focus,
+html[data-theme="light"] body .ui-dialog--form .ui-textarea:focus {
+  border-color: rgba(22, 163, 74, 0.5);
+  background: #ffffff;
+  box-shadow:
+    0 0 0 3px rgba(22, 163, 74, 0.12),
+    0 6px 16px rgba(18, 38, 28, 0.05);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-choice {
+  border-color: rgba(18, 38, 28, 0.09);
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(18, 38, 28, 0.04);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-choice__option {
+  color: var(--muted);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-choice__option:hover {
+  background: #f2f8f4;
+  color: var(--text);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-choice__option[aria-checked="true"] {
+  background: #e1f4e8;
+  color: #0b2a1c;
+  box-shadow:
+    inset 0 0 0 1px rgba(22, 163, 74, 0.16),
+    0 4px 10px rgba(18, 38, 28, 0.05);
+}
+
+html[data-theme="light"] body .ui-dialog--form .ui-btn--secondary {
+  border-color: rgba(18, 38, 28, 0.1);
+  background: #ffffff;
+  color: var(--text);
+  box-shadow: 0 4px 12px rgba(18, 38, 28, 0.04);
+}

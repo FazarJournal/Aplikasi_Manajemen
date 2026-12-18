@@ -310,7 +310,7 @@ export class App {
       if (reminder.due) {
         notifications.push({
           id: 'backup-reminder',
-          icon: 'database',
+          icon: icon('database'),
           title: 'Cadangkan data',
           text: `${describeBackupAge(reminder)}. Ekspor JSON dari Pengaturan agar data aman jika perangkat berganti.`,
           tone: 'warning',

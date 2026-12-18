@@ -71,8 +71,8 @@
 [data-theme="light"] {
   color-scheme: light;
 
-  --canvas-rgb: 244 248 245;
-  --canvas-deep-rgb: 232 240 235;
+  --canvas-rgb: 229 239 233;
+  --canvas-deep-rgb: 213 227 219;
   --ink-rgb: 18 38 28;
   --brand-rgb: 4 120 87;
   --brand-strong-rgb: 22 163 74;
@@ -80,11 +80,11 @@
   --warning-rgb: 180 83 9;
   --danger-rgb: 190 18 60;
 
-  --bg: #f4f8f5;
-  --bg-deep: #e8f0eb;
+  --bg: #e5efe9;
+  --bg-deep: #d5e3db;
   --surface-1: rgb(255 255 255 / 0.82);
   --surface-2: #ffffff;
-  --surface-3: rgba(18, 38, 28, 0.06);
+  --surface-3: #eef5f0;
   --surface-solid: #f7fbf8;
   --toast-bg: rgb(255 255 255 / 0.97);
   --scrim: rgba(18, 38, 28, 0.32);

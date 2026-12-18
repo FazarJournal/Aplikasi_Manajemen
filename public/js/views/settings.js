@@ -14,10 +14,10 @@ import { downloadJSON, formatBytes, toDateKey } from '../core/utils.js';
 function createSection({ iconName, title, description, badge = null, tone = 'default' }) {
   const section = el('section', {
     class: [
-      'rounded-[26px] border p-4',
+      'settings-section rounded-[26px] border p-4',
       tone === 'danger'
-        ? 'border-danger/15 bg-danger/[0.035]'
-        : 'border-ink/[0.06] bg-ink/[0.035]',
+        ? 'settings-section--danger border-danger/15'
+        : 'border-ink/[0.06]',
     ].join(' '),
   });
   const header = el('header', { class: 'flex items-start gap-3' });
